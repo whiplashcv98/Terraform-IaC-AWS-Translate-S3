@@ -6,3 +6,9 @@ largefile.zip
 /node_modules/
 /dist/
 
+# Terraform system files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.exe
