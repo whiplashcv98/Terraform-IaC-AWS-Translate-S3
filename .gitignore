@@ -1,4 +1,8 @@
-lambda.zip
-.terraform/
-.terraform/
-.terraform/
+# Ignore specific large files
+largefile.zip
+*.tar
+*.iso
+# Ignore folders
+/node_modules/
+/dist/
+
